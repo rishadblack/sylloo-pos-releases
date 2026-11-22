@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rishadblack/desktop-pos-releases/releases/latest"><img src="https://img.shields.io/github/v/release/rishadblack/desktop-pos-releases?label=latest%20version&color=07556a" alt="Latest version"></a>
+  <a href="https://github.com/rishadblack/sylloo-pos-releases/releases/latest"><img src="https://img.shields.io/github/v/release/rishadblack/sylloo-pos-releases?label=latest%20version&color=07556a" alt="Latest version"></a>
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20(64--bit)-f49031" alt="Windows 10 and 11, 64-bit">
 </p>
 
@@ -18,15 +18,15 @@
 
 ## Download
 
-### [⬇ Download the latest version](https://github.com/rishadblack/desktop-pos-releases/releases/latest)
+### [⬇ Download the latest version](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos-setup.exe)
 
 On the release page, under **Assets**, click **`Sylloo-POS-x.x.x-setup.exe`**.
 
-Current version: **2.1.2** ([direct download](https://github.com/rishadblack/desktop-pos-releases/releases/download/v2.1.2/Sylloo-POS-2.1.2-setup.exe), 162 MB).
+Current version: **2.1.2** ([direct download](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos-setup.exe), 162 MB).
 
 ### Android till
 
-For an Android phone or tablet (Android 8.0 and newer): [sylloo-pos.apk](https://github.com/rishadblack/desktop-pos-releases/releases/latest/download/sylloo-pos.apk) (0.1.2, 43 MB). Open it on the device; Android asks once to allow installing apps from your browser or files app. Sylloo POS is not on Google Play.
+For an Android phone or tablet (Android 8.0 and newer): [sylloo-pos.apk](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos.apk) (0.1.2, 43 MB). Open it on the device; Android asks once to allow installing apps from your browser or files app. Sylloo POS is not on Google Play.
 
 ## Requirements
 
@@ -41,7 +41,7 @@ For an Android phone or tablet (Android 8.0 and newer): [sylloo-pos.apk](https:/
 
 Sylloo POS is signed with the Sylloo certificate. Do this once on each computer before installing, so Windows recognises Sylloo as the publisher and doesn't block the installer.
 
-1. Download [`sylloo-code-signing.cer`](https://github.com/rishadblack/desktop-pos-releases/raw/main/certificate/sylloo-code-signing.cer) and [`install-certificate.cmd`](https://github.com/rishadblack/desktop-pos-releases/raw/main/certificate/install-certificate.cmd) into the **same folder**.
+1. Download [`sylloo-code-signing.cer`](https://github.com/rishadblack/sylloo-pos-releases/raw/main/certificate/sylloo-code-signing.cer) and [`install-certificate.cmd`](https://github.com/rishadblack/sylloo-pos-releases/raw/main/certificate/install-certificate.cmd) into the **same folder**.
 2. Right-click **`install-certificate.cmd`** and choose **Run as administrator**.
 3. Click **Yes** when Windows asks for permission. Wait for **"Done"**, then press any key.
 
@@ -76,7 +76,7 @@ To check that you have the right certificate: it is issued to **CN=Sylloo, O=Syl
 
 Sylloo POS updates itself. When a new version is ready, the app tells you and installs it after a restart, so you don't need to download anything again.
 
-You can always install the [latest version](https://github.com/rishadblack/desktop-pos-releases/releases/latest) over your current one. Your data and settings are kept.
+You can always install the [latest version](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos-setup.exe) over your current one. Your data and settings are kept.
 
 ## Customer display
 
@@ -96,4 +96,4 @@ Sylloo POS is made by Sylloo System Ltd, Finland.
 
 ## All versions
 
-See every release and its changes on the [Releases page](https://github.com/rishadblack/desktop-pos-releases/releases).
+See every release and its changes on the [Releases page](https://github.com/rishadblack/sylloo-pos-releases/releases).
