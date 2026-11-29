@@ -22,7 +22,7 @@
 
 On the release page, under **Assets**, click **`Sylloo-POS-x.x.x-setup.exe`**.
 
-Current version: **2.1.2** ([direct download](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos-setup.exe), 162 MB).
+Current version: **2.1.3** ([direct download](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos-setup.exe), 162 MB).
 
 ### Android till
 
