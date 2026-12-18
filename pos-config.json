@@ -1,7 +1,7 @@
 {
     "payload": {
         "schema": 1,
-        "serial": 22,
+        "serial": 23,
         "erp": {
             "base_url": "https://sylloo.app",
             "image_hosts": [
@@ -20,16 +20,16 @@
             "latest_version": "2.1.8",
             "minimum_version": "2.0.0",
             "android": {
-                "version": "0.1.8",
-                "url": "https://github.com/rishadblack/sylloo-pos-releases/releases/download/v2.1.6/sylloo-pos.apk",
-                "sha256": "8c7a1694d8f018e89f953507ea3c03821c997600db7f7f24f2dbb7d638cdf085"
+                "version": "0.1.9",
+                "url": "https://github.com/rishadblack/sylloo-pos-releases/releases/download/v2.1.8/sylloo-pos.apk",
+                "sha256": "ca137cd306b321a2142b7f8fd7f9a9cf1a1d5c0c8f3327bb479d107e42ea9061"
             }
         },
         "notice": {
             "message": "",
             "level": "info"
         },
-        "issued_at": "2026-12-18T13:56:37Z"
+        "issued_at": "2026-12-18T14:06:56Z"
     },
-    "signature": "GeLJ9NGuXd+ExjZYXgY0Y3QtZb3WKgVKduX01jl8ICrVYyLjg56ZWGWEtydxURYysORljjfI3zGMVy9QlQEHDA=="
+    "signature": "biT1GvZe87REQBN2/DNuN5Qdfxh91NgiWvwK3tlkd3FYotB5RDO7u8t3qCYo2oaBS/zy4lPQa1dlI0DkFW/mCA=="
 }
