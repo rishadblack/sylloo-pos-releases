@@ -1,7 +1,7 @@
 {
     "payload": {
         "schema": 1,
-        "serial": 21,
+        "serial": 22,
         "erp": {
             "base_url": "https://sylloo.app",
             "image_hosts": [
@@ -17,7 +17,7 @@
             "key": "dioGhvCjZveRSZYzRyRL8jvwJxWSYQo1"
         },
         "release": {
-            "latest_version": "2.1.7",
+            "latest_version": "2.1.8",
             "minimum_version": "2.0.0",
             "android": {
                 "version": "0.1.8",
@@ -29,7 +29,7 @@
             "message": "",
             "level": "info"
         },
-        "issued_at": "2026-12-13T10:50:20Z"
+        "issued_at": "2026-12-18T13:56:37Z"
     },
-    "signature": "Ef+ORK5cs0iK/qCbqM1u0Uhk4lSEugXcU1dtg0mARwAIulDA7QAhaJsyl8d0u+u7h78YlOd4Xzw857F8jAXyBg=="
+    "signature": "GeLJ9NGuXd+ExjZYXgY0Y3QtZb3WKgVKduX01jl8ICrVYyLjg56ZWGWEtydxURYysORljjfI3zGMVy9QlQEHDA=="
 }
