@@ -26,7 +26,7 @@ Current version: **2.1.10** ([direct download](https://github.com/rishadblack/sy
 
 ### Android till
 
-For an Android phone or tablet (Android 8.0 and newer): [sylloo-pos.apk](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos.apk) (0.1.9, 85 MB). Open it on the device; Android asks once to allow installing apps from your browser or files app. Sylloo POS is not on Google Play.
+For an Android phone or tablet (Android 8.0 and newer): [sylloo-pos.apk](https://github.com/rishadblack/sylloo-pos-releases/releases/latest/download/sylloo-pos.apk) (0.1.10, 44 MB). Open it on the device; Android asks once to allow installing apps from your browser or files app. Sylloo POS is not on Google Play.
 
 ## Requirements
 
